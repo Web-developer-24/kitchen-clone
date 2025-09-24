@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/kitchen-clone/static/css/main.505050a1.css",
+    "main.js": "/kitchen-clone/static/js/main.5da5d716.js",
+    "static/js/453.58fe719c.chunk.js": "/kitchen-clone/static/js/453.58fe719c.chunk.js",
+    "static/media/home-4.webp": "/kitchen-clone/static/media/home-4.61364546fecc0c2826a9.webp",
+    "static/media/home-5.jpeg": "/kitchen-clone/static/media/home-5.44aff205ded757f2a99c.jpeg",
+    "static/media/trending-3.webp": "/kitchen-clone/static/media/trending-3.d7202358d53f9f00a592.webp",
+    "static/media/checkout-3.webp": "/kitchen-clone/static/media/checkout-3.1d7f1b1808ae424a2f36.webp",
+    "static/media/home-3.webp": "/kitchen-clone/static/media/home-3.66f23911240e65f5745e.webp",
+    "static/media/trending-1.webp": "/kitchen-clone/static/media/trending-1.f8084c09424101038e09.webp",
+    "static/media/trending-4.webp": "/kitchen-clone/static/media/trending-4.d8813e0e02e84b2bb826.webp",
+    "static/media/Home-1.webp": "/kitchen-clone/static/media/Home-1.3bed33e57f9cde474d9a.webp",
+    "static/media/trending-2.webp": "/kitchen-clone/static/media/trending-2.fcb1e798527d58304d8c.webp",
+    "static/media/party.webp": "/kitchen-clone/static/media/party.470c473803547c50259a.webp",
+    "static/media/checkout-2.webp": "/kitchen-clone/static/media/checkout-2.02d13a7997359e4d2aa9.webp",
+    "static/media/must-read-1.webp": "/kitchen-clone/static/media/must-read-1.1fa953bd21ac37cb1445.webp",
+    "static/media/home-2.webp": "/kitchen-clone/static/media/home-2.91b62e2ad13e35b18e55.webp",
+    "static/media/must-read-4.webp": "/kitchen-clone/static/media/must-read-4.f37dcde26d9c099938d2.webp",
+    "static/media/cook-1.jpeg": "/kitchen-clone/static/media/cook-1.03dbb134dd7eab3ffd45.jpeg",
+    "static/media/checkout-1.webp": "/kitchen-clone/static/media/checkout-1.b06b71b41eba7baab4d8.webp",
+    "static/media/cook-3.webp": "/kitchen-clone/static/media/cook-3.4bd9d993143c3172ff3e.webp",
+    "static/media/cook-2.jpeg": "/kitchen-clone/static/media/cook-2.bf99552e66de4076c72b.jpeg",
+    "static/media/cook-4.webp": "/kitchen-clone/static/media/cook-4.df3b7527bd7608bb0a5a.webp",
+    "static/media/must-read-3.webp": "/kitchen-clone/static/media/must-read-3.22cd121a861765cde821.webp",
+    "static/media/must-read-2.webp": "/kitchen-clone/static/media/must-read-2.a15fa506eb274465ed34.webp",
+    "static/media/logo.png": "/kitchen-clone/static/media/logo.046c32bda86fa14976ee.png",
+    "static/media/stuck.webp": "/kitchen-clone/static/media/stuck.a4f87d7e32ef4c1c9e10.webp",
+    "static/media/slick.svg": "/kitchen-clone/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/kitchen-clone/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/kitchen-clone/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/kitchen-clone/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/kitchen-clone/index.html",
+    "main.505050a1.css.map": "/kitchen-clone/static/css/main.505050a1.css.map",
+    "main.5da5d716.js.map": "/kitchen-clone/static/js/main.5da5d716.js.map",
+    "453.58fe719c.chunk.js.map": "/kitchen-clone/static/js/453.58fe719c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.505050a1.css",
+    "static/js/main.5da5d716.js"
+  ]
+}
